@@ -116,6 +116,26 @@ body.quiz-page {
   color: var(--teal-dark);
 }
 
+.quiz-schedule-nav-btn {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--white);
+  background: var(--teal-primary);
+  text-decoration: none;
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  transition: var(--transition);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.quiz-schedule-nav-btn:hover {
+  background: var(--teal-dark);
+  color: var(--white);
+}
+
 /* Contenedor Principal */
 .quiz-main-container {
   max-width: 760px;

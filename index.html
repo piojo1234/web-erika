@@ -13,8 +13,8 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Erika Rodríguez — Psicóloga en Villavicencio & Online | Autoestima, Pareja & Vocacional</title>
-  <meta name="description" content="Psicóloga egresada de la Universidad Cooperativa de Colombia (UCC), Registro ReTHUS. Consulta presencial en Villavicencio (Meta) y online. Fortalecimiento de la Autoestima, Terapia de Pareja y Orientación Vocacional.">
+  <title>Psicóloga en Villavicencio & Online | Dra. Erika Rodríguez</title>
+  <meta name="description" content="Psicoterapia individual, terapia de pareja y autoestima en Villavicencio y consulta online. Psicóloga Erika Rodríguez (ReTHUS). Agenda tu cita aquí.">
   <link rel="canonical" href="https://erikarodriguezpsicologa.com/">
   <link rel="icon" type="image/png" href="assets/images/logo-flower.png">
   <link rel="apple-touch-icon" href="assets/images/logo-flower.png">
@@ -41,101 +41,44 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["PsychologicalService", "MedicalBusiness"],
-        "@id": "https://erikarodriguezpsicologa.com/#business",
-        "name": "Erika Rodríguez — Psicóloga en Villavicencio",
-        "description": "Atención psicológica presencial en Villavicencio (Meta) y consulta online. Especialista en fortalecimiento de la autoestima en adolescentes, jóvenes, mujeres y hombres, terapia de pareja y orientación vocacional interdisciplinar.",
+        "@type": "PsychologicService",
+        "@id": "https://erikarodriguezpsicologa.com/#service",
+        "name": "Consulta Psicológica Erika Rodríguez",
         "url": "https://erikarodriguezpsicologa.com/",
-        "telephone": "+573219315490",
-        "email": "contacto@erikarodriguezpsicologa.com",
+        "image": "https://erikarodriguezpsicologa.com/assets/logo-flower-DXvfiV78.png",
+        "telephone": "+573043542231",
         "priceRange": "$$",
-        "image": "https://erikarodriguezpsicologa.com/assets/images/logo.png",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Villavicencio",
           "addressRegion": "Meta",
           "addressCountry": "CO"
         },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": 4.1420,
-          "longitude": -73.6266
-        },
-        "hasMap": "https://www.google.com/searchviewer/10?svid=CAwSHRIbCgNwdnESFENnMHZaeTh4TVhwb05uY3llWGd5GAo",
-        "sameAs": [
-          "https://www.instagram.com/psicologaerikarodriguez/",
-          "https://www.google.com/searchviewer/10?svid=CAwSHRIbCgNwdnESFENnMHZaeTh4TVhwb05uY3llWGd5GAo"
-        ],
-        "openingHoursSpecification": [
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-            "opens": "08:00",
-            "closes": "19:00"
-          },
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Saturday"],
-            "opens": "08:00",
-            "closes": "14:00"
-          }
-        ],
         "areaServed": [
           {
             "@type": "City",
             "name": "Villavicencio"
           },
           {
-            "@type": "AdministrativeArea",
-            "name": "Departamento del Meta"
-          },
-          {
             "@type": "Country",
             "name": "Colombia"
           }
         ],
-        "availableService": [
-          {
-            "@type": "MedicalTherapy",
-            "name": "Terapia de Autoestima y Autoconcepto"
-          },
-          {
-            "@type": "MedicalTherapy",
-            "name": "Terapia de Pareja y Vínculos Conscientes"
-          },
-          {
-            "@type": "MedicalTherapy",
-            "name": "Orientación Vocacional Interdisciplinar"
+        "provider": {
+          "@type": "Person",
+          "@id": "https://erikarodriguezpsicologa.com/#erika",
+          "name": "Erika Rodríguez",
+          "jobTitle": "Psicóloga Clínica",
+          "alumniOf": "Universidad Cooperativa de Colombia",
+          "hasCredential": {
+            "@type": "EducationalOccupationalCredential",
+            "credentialCategory": "degree",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "Colegio Colombiano de Psicólogos (COLPSIC) - ReTHUS"
+            }
           }
-        ],
-        "founder": {
-          "@id": "https://erikarodriguezpsicologa.com/#person"
         }
-      },
-      {
-        "@type": "Person",
-        "@id": "https://erikarodriguezpsicologa.com/#person",
-        "name": "Erika Rodríguez",
-        "jobTitle": "Psicóloga",
-        "alumniOf": {
-          "@type": "CollegeOrUniversity",
-          "name": "Universidad Cooperativa de Colombia"
-        },
-        "hasCredential": {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Registro ReTHUS (Registro de Talento Humano en Salud)",
-          "credentialCategory": "Profesional en Psicología — Ley 1090 de 2006"
-        },
-        "url": "https://erikarodriguezpsicologa.com/",
-        "sameAs": [
-          "https://www.instagram.com/psicologaerikarodriguez/"
-        ],
-        "knowsAbout": [
-          "Autoestima",
-          "Terapia de Pareja",
-          "Orientación Vocacional",
-          "Psicología Clínica y del Bienestar"
-        ]
       }
     ]
   }
@@ -182,7 +125,16 @@
           <li><a href="#pareja">Pareja</a></li>
           <li><a href="#vocacional">Vocacional</a></li>
           <li><a href="psicologa-villavicencio.html" style="color: var(--teal); font-weight: 600;">Villavicencio 📍</a></li>
-          <li><a href="#tests">Tests Gratuitos</a></li>
+          <li class="nav-dropdown">
+            <a href="#tests" class="nav-dropdown-toggle">Tests / Recursos <span class="chevron">▾</span></a>
+            <ul class="nav-dropdown-menu">
+              <li><a href="test-autoestima.html">🌱 Test de Autoestima</a></li>
+              <li><a href="test-lenguaje-amor.html">🤍 Test de Lenguajes del Amor</a></li>
+              <li><a href="test-vocacional.html">🧭 Test de Orientación Vocacional</a></li>
+              <li><a href="guia-calmar-autocritica-autoestima.html">📖 Miniguía Autoestima (PDF)</a></li>
+              <li><a href="#recursos">👑 Club & Programas</a></li>
+            </ul>
+          </li>
           <li><a href="#recursos">Guías & Club</a></li>
           <li><a href="#testimonios">Opiniones</a></li>
           <li><a href="#contacto">Contacto</a></li>
@@ -218,7 +170,11 @@
       <li><a href="#vocacional">Orientación Vocacional</a></li>
       <li><a href="psicologa-villavicencio.html" style="color: var(--teal); font-weight: 700;">📍 Consulta en Villavicencio</a></li>
       <li><a href="proyectate.html">Programa Proyéctate</a></li>
-      <li><a href="#tests">Tests Gratuitos</a></li>
+      <li style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--teal); font-weight: 700; margin-top: 10px; padding-left: 0;">Tests Gratuitos & Recursos:</li>
+      <li style="padding-left: 12px;"><a href="test-autoestima.html">🌱 Test de Autoestima</a></li>
+      <li style="padding-left: 12px;"><a href="test-lenguaje-amor.html">🤍 Test de Lenguajes del Amor</a></li>
+      <li style="padding-left: 12px;"><a href="test-vocacional.html">🧭 Test de Orientación Vocacional</a></li>
+      <li style="padding-left: 12px;"><a href="guia-calmar-autocritica-autoestima.html">📖 Miniguía Autoestima (PDF)</a></li>
       <li><a href="#recursos">Guías, Talleres & Club</a></li>
       <li><a href="#testimonios">Opiniones</a></li>
       <li><a href="#contacto">Contacto</a></li>
@@ -232,10 +188,13 @@
   <section class="hero-section">
     <div class="container hero-grid">
       <div class="hero-content">
-        <div class="kicker">Psicología & Desarrollo Personal • Villavicencio (Meta) & Online • UCC</div>
+        <div class="kicker">Psicología Clínica & Desarrollo Personal • Villavicencio (Meta) & Online • UCC</div>
         <h1 class="hero-title">
-          La autoestima es la raíz de todo <span class="serif-accent">lo que construyes.</span>
+          Psicóloga Clínica en Villavicencio | Consulta Presencial y Online
         </h1>
+        <p class="hero-lead-quote" style="font-family: var(--font-serif); font-size: 1.35rem; font-style: italic; color: var(--teal); margin: 10px 0 16px;">
+          «La autoestima es la raíz de todo lo que construyes.»
+        </p>
         <p class="hero-desc">
           El filtro con el que te valoras define cómo amas, cómo trabajas y cómo decides. Consulta psicológica presencial en <strong>Villavicencio (Meta)</strong> y atención online para Colombia y el exterior. Enfoque especializado en <strong>autoestima para jóvenes, mujeres y hombres</strong>, <strong>terapia de pareja</strong> y <strong>orientación vocacional interdisciplinar</strong>.
         </p>
@@ -315,9 +274,9 @@
   <section class="section" id="sobre-mi">
     <div class="container about-grid">
       <div class="about-card-visual">
-        <div class="kicker">Trayectoria & Filosofía</div>
+        <div class="kicker">Trayectoria & Enfoque Clínico</div>
         <h2 style="font-family: var(--font-display); font-size: 2.2rem; color: var(--abyssal); margin-bottom: 16px;">
-          De la raíz <span class="serif-accent">al reencuentro interior.</span>
+          Servicios de Psicoterapia en Villavicencio y <span class="serif-accent">Atención Online</span>
         </h2>
         <div class="about-quote-box">
           <p>«La autoestima no es vanidad ni optimismo ciego: es el respeto incondicional por tu propia existencia y la base desde donde te relacionas con el mundo.»</p>
@@ -348,6 +307,31 @@
       </div>
 
       <div class="about-content">
+        <!-- Snippet GEO de Respuesta Directa y Tabla de Atributos para Motores IA (ChatGPT, Perplexity, Claude) -->
+        <div class="geo-entity-block">
+          <div class="direct-answer-snippet">
+            <p><strong>Erika Rodríguez</strong> es psicóloga clínica profesional egresada de la Universidad Cooperativa de Colombia (UCC) con registro oficial ReTHUS (Ley 1090 de 2006). Especializada en psicoterapia individual, fortalecimiento de la autoestima y terapia de pareja en modalidad presencial en Villavicencio y consulta online con agendamiento directo.</p>
+          </div>
+          <div class="geo-attributes-table-wrapper">
+            <table class="geo-attributes-table">
+              <tbody>
+                <tr>
+                  <th>Modalidad</th>
+                  <td>Presencial en consultorio privado en Villavicencio (Meta) y Consulta Psicológica Online (Colombia y exterior)</td>
+                </tr>
+                <tr>
+                  <th>Enfoque Terapéutico</th>
+                  <td>Psicoterapia clínica basada en evidencia, Fortalecimiento de Autoestima, Terapia de Pareja y Arteterapia</td>
+                </tr>
+                <tr>
+                  <th>Público Objetivo</th>
+                  <td>Adolescentes, jóvenes, mujeres, hombres adultos, parejas y personas en procesos migratorios</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
         <div class="about-text">
           <p>
             Soy Erika Rodríguez, psicóloga egresada de la <strong>Universidad Cooperativa de Colombia</strong>. Mi trabajo se centra en un pilar esencial: <strong>la reconstrucción de la autoestima</strong>. He comprobado que detrás de la ansiedad relacional, el agotamiento laboral, la parálisis vocacional o los conflictos familiares, casi siempre yace un autoconcepto lastimado o una profunda dificultad para poner límites.
@@ -380,7 +364,7 @@
     <div class="container">
       <div class="section-header">
         <div class="kicker">El Pilar Central de Mi Enfoque</div>
-        <h2 class="section-title">Autoestima para Cada <span class="serif-accent">Etapa de la Vida</span></h2>
+        <h2 class="section-title">Especialidades: Autoestima, Relaciones de Pareja y <span class="serif-accent">Crecimiento Personal</span></h2>
         <p class="section-subtitle">
           Acompañamiento psicológico especializado desde la adolescencia en adelante, adaptado a los retos específicos de cada etapa y contexto vital:
         </p>
@@ -566,10 +550,10 @@
   <section class="section" id="tests">
     <div class="container">
       <div class="section-header">
-        <div class="kicker">Diagnósticos Gratuitos</div>
-        <h2 class="section-title">Tests de <span class="serif-accent">Autoconocimiento</span></h2>
+        <div class="kicker">Diagnósticos Gratuitos & Herramientas Clínicas</div>
+        <h2 class="section-title">Tests Psicológicos y Recursos <span class="serif-accent">Interactivos Gratuitos</span></h2>
         <p class="section-subtitle">
-          Cuestionarios interactivos de 2 minutos diseñados para brindarte claridad inmediata sobre tu autoestima, dinámicas de pareja y rumbo vocacional.
+          Cuestionarios interactivos de 2 minutos diseñados para brindarte claridad inmediata sobre tu autoestima, dinámicas de pareja y rumbo vocacional:
         </p>
       </div>
 
@@ -952,6 +936,86 @@
     </div>
   </section>
 
+  <!-- Sección: Preguntas Frecuentes sobre la Consulta Psicológica -->
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <div class="kicker">Claridad & Orientación Terapéutica</div>
+        <h2 class="section-title">Preguntas Frecuentes sobre la <span class="serif-accent">Consulta Psicológica</span></h2>
+        <p class="section-subtitle">
+          Respuestas transparentes a las dudas más comunes sobre modalidades, agendamiento y confidencialidad profesional:
+        </p>
+      </div>
+
+      <div class="accordion">
+        <!-- FAQ 1 -->
+        <div class="accordion-item active">
+          <button class="accordion-trigger" type="button">
+            <span>¿Cómo es el proceso para agendar una cita presencial u online?</span>
+            <span class="arrow">↓</span>
+          </button>
+          <div class="accordion-content">
+            <p>
+              El agendamiento es directo y personalizado a través de WhatsApp (+57 321 9315490). Escríbenos indicando tu motivo de consulta (individual, pareja o vocacional) y coordinaremos el horario disponible que mejor se ajuste a tu tiempo, ya sea en nuestro consultorio privado en Villavicencio o en modalidad online.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="accordion-item">
+          <button class="accordion-trigger" type="button">
+            <span>¿Dónde está ubicado el consultorio en Villavicencio y cómo se maneja la privacidad?</span>
+            <span class="arrow">↓</span>
+          </button>
+          <div class="accordion-content">
+            <p>
+              La consulta presencial se atiende en un consultorio privado, sereno y accesible en un sector céntrico y seguro de Villavicencio (Meta), con parqueadero cercano. Para proteger tu intimidad y garantizar sesiones sin interrupciones ni cruces en salas de espera, la dirección exacta y piso se facilitan al confirmar la reserva.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="accordion-item">
+          <button class="accordion-trigger" type="button">
+            <span>¿Qué diferencia al enfoque en autoestima de otras psicoterapias?</span>
+            <span class="arrow">↓</span>
+          </button>
+          <div class="accordion-content">
+            <p>
+              La autoestima no se aborda con frases motivacionales superficiales, sino como la estructura de base que sostiene tus decisiones, relaciones y límites. Trabajamos clínicamente sobre el diálogo interno, la desactivación de la culpa y la autoexigencia, permitiéndote construir seguridad personal sostenible.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="accordion-item">
+          <button class="accordion-trigger" type="button">
+            <span>¿Cómo funciona la terapia de pareja y qué duración tiene cada sesión?</span>
+            <span class="arrow">↓</span>
+          </button>
+          <div class="accordion-content">
+            <p>
+              Cada sesión tiene una duración de 50 a 60 minutos. Proveemos un entorno neutral y libre de juicios para desarmar los ciclos de reclamo y distanciamiento, comprender los distintos lenguajes afectivos de cada miembro y establecer acuerdos claros de convivencia y proyecto conjunto.
+            </p>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="accordion-item">
+          <button class="accordion-trigger" type="button">
+            <span>¿Cuál es el respaldo legal, académico y de confidencialidad de la atención?</span>
+            <span class="arrow">↓</span>
+          </button>
+          <div class="accordion-content">
+            <p>
+              Erika Rodríguez es psicóloga egresada de la Universidad Cooperativa de Colombia (UCC), con acreditación oficial en el ReTHUS (Registro de Talento Humano en Salud). Toda sesión está estrictamente protegida bajo el secreto profesional y el código deontológico de la Ley 1090 de 2006 de Colombia.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Sección de Contacto -->
   <section class="section section-dark" id="contacto">
     <div class="container">
@@ -1011,8 +1075,8 @@
             <li><a href="proyectate.html">Proyéctate Interdisciplinar</a></li>
             <li><a href="#recursos">Guías, Talleres & Club</a></li>
             <li><a href="test-autoestima.html">Test de Autoestima</a></li>
-            <li><a href="test-lenguaje-amor.html">Test Lenguajes del Amor</a></li>
-            <li><a href="test-vocacional.html">Test Vocacional</a></li>
+            <li><a href="test-lenguaje-amor.html">Test de Lenguajes del Amor</a></li>
+            <li><a href="test-vocacional.html">Test de Orientación Vocacional</a></li>
           </ul>
         </div>
 

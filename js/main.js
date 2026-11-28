@@ -9,6 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
   initGoogleReviews();
   initScrollAnimations();
+  initAccordions();
 });
 
 /* 1. Header Sticky Effect */
@@ -257,4 +258,29 @@ document.addEventListener('click', (e) => {
     }
   }
 });
+
+/* 7. Acordeones de Preguntas Frecuentes (FAQ) */
+function initAccordions() {
+  const triggers = document.querySelectorAll('.accordion-trigger');
+  triggers.forEach(trigger => {
+    trigger.addEventListener('click', () => {
+      const item = trigger.closest('.accordion-item');
+      if (!item) return;
+      const isOpen = item.classList.contains('active');
+      const parent = item.closest('.accordion');
+      
+      if (parent) {
+        parent.querySelectorAll('.accordion-item').forEach(other => {
+          if (other !== item) other.classList.remove('active');
+        });
+      }
+
+      if (isOpen) {
+        item.classList.remove('active');
+      } else {
+        item.classList.add('active');
+      }
+    });
+  });
+}
 
